@@ -18,7 +18,6 @@ def reg_data():
     return X, y, w_true, b_true
 
 
-# ---------------------------------------------------------------- ex1
 def test_ex1_fit_transform_stats():
     X = np.random.default_rng(0).normal(5, 3, size=(100, 4))
     Z = ex1.StandardScaler().fit_transform(X)
@@ -50,7 +49,6 @@ def test_ex1_transform_before_fit_raises():
     assert not isinstance(exc.value, NotImplementedError)
 
 
-# ---------------------------------------------------------------- ex2
 def test_ex2_loss_value():
     X = np.array([[1.0], [2.0]])
     loss, dw, db = ex2.mse_loss_and_grad(X, np.array([1.0, 1.0]), np.array([1.0]), 0.0)
@@ -80,7 +78,6 @@ def test_ex2_numerical_grad_simple():
     assert np.allclose(g, [2.0, -4.0, 6.0], atol=1e-5)
 
 
-# ---------------------------------------------------------------- ex3
 def test_ex3_full_batch_recovers_weights(reg_data):
     X, y, w_true, b_true = reg_data
     w, b, hist = ex3.fit_gd(X, y, lr=0.1, epochs=300)
@@ -98,7 +95,6 @@ def test_ex3_minibatch_converges_and_is_seeded(reg_data):
     assert hist[-1] < hist[0]
 
 
-# ---------------------------------------------------------------- ex4
 def test_ex4_alpha_zero_is_ols(reg_data):
     X, y, _, _ = reg_data
     w, b = ex4.fit_ridge(X, y, alpha=0.0)
