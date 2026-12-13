@@ -1,14 +1,14 @@
 # ML daily practice
 
-Daily Python exercises aimed at ML engineer and AI engineer skills. A new day
-lands every morning with a few small exercises (about 20 to 40 minutes total),
-each checked by pytest. It starts from Python basics and builds up to ML, deep
-learning and AI engineering: see [CURRICULUM.md](CURRICULUM.md).
+Daily exercises for ML engineer and AI engineer skills. A new day lands every
+morning with 3 to 4 exercises (about 45 to 60 minutes), each checked by pytest.
+You implement the fundamentals of ML, deep learning, transformers, RAG and MLOps
+yourself, from the basic idea up: see [CURRICULUM.md](CURRICULUM.md).
 
 ## Setup (once)
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt   # just pytest for now; numpy/pandas come in later phases
+pip install -r requirements.txt   # pytest + numpy (torch added in week 5)
 ```
 
 ## Daily loop
@@ -23,4 +23,3 @@ pip install -r requirements.txt   # just pytest for now; numpy/pandas come in la
 
 To check the reference solutions themselves: `PRACTICE_SOLUTIONS=1 pytest days/day_XXX`.
 
-Difficulty starts at the very beginning and adjusts to feedback.
