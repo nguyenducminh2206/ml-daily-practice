@@ -7,3 +7,4 @@
 | 003 | 2026-12-16 | L1, Huber, CV for alpha | /3 | | |
 | 004 | 2026-12-17 | Poly features, Momentum/Adam, Newton logreg | /3 | | |
 | 005 | 2026-12-18 | Class weights, Poisson GLM, LR schedules | /3 | | |
+| 006 | 2026-12-19 | Elastic net (FISTA), quantile regression, sklearn estimator | /3 | | |
