@@ -8,3 +8,4 @@
 | 004 | 2026-12-17 | Poly features, Momentum/Adam, Newton logreg | /3 | | |
 | 005 | 2026-12-18 | Class weights, Poisson GLM, LR schedules | /3 | | |
 | 006 | 2026-12-19 | Elastic net (FISTA), quantile regression, sklearn estimator | /3 | | |
+| 007 | 2026-12-20 | Review: weighted ridge, softmax+L2+Adam, TS splits | /3 | | |
