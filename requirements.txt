@@ -1,5 +1,6 @@
 pytest>=8
 numpy>=1.26
 scikit-learn>=1.4
+scipy>=1.10
 # added in later weeks:
 # torch

@@ -12,3 +12,4 @@
 | 008 | 2026-12-21 | Metrics: confusion/F1, ROC-AUC, average precision | /3 | | |
 | 009 | 2026-12-22 | Calibration: reliability/ECE, Platt, isotonic PAV | /3 | | |
 | 010 | 2026-12-23 | CV: stratified, group, leakage | /3 | | |
+| 011 | 2026-12-24 | Bootstrap CI, permutation test, McNemar | /3 | | |
