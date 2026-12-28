@@ -16,3 +16,4 @@
 | 012 | 2026-12-25 | nDCG, cost-optimal threshold, KS/Gini/lift | /3 | | |
 | 013 | 2026-12-26 | Nested CV, OOF target encoding, adversarial validation | /3 | | |
 | 014 | 2026-12-27 | Review: OvR AUC, paired AUC CI, temperature scaling | /3 | | |
+| 015 | 2026-12-28 | kNN: distances, classifier, LOO k | /3 | | |
