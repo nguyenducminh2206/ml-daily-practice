@@ -19,3 +19,4 @@
 | 015 | 2026-12-28 | kNN: distances, classifier, LOO k | /3 | | |
 | 016 | 2026-12-29 | Tree splits: impurity, clf/reg best split | /3 | | |
 | 017 | 2026-12-30 | CART classifier/regressor, importances | /3 | | |
+| 018 | 2026-12-31 | Bootstrap/OOB, random forest, permutation importance | /3 | | |
