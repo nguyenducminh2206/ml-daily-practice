@@ -21,3 +21,4 @@
 | 017 | 2026-12-30 | CART classifier/regressor, importances | /3 | | |
 | 018 | 2026-12-31 | Bootstrap/OOB, random forest, permutation importance | /3 | | |
 | 019 | 2027-01-01 | Gradient boosting: regressor, log-loss classifier, staged | /3 | | |
+| 020 | 2027-01-02 | k-means++, Lloyd k-means, PCA via SVD | /3 | | |
